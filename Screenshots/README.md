@@ -1,19 +1,33 @@
-
----
-
 ## 📸 Evidence & Screenshots
 
-Here is the visual evidence collected during the Week 2 Footprinting and Scanning exercises.
-
 ### 1. OSINT & Passive Reconnaissance
-**theHarvester Scan (Searching sources and missing API keys)**
+**theHarvester Scan (Searching sources and API key errors)**
 ![theHarvester](./Screenshots/07_theharvester.png)
 
 **Maltego Infrastructure Mapping (Tracing to HostGator/Oracle)**
 ![Maltego Graph](./Screenshots/08_maltego.png)
 
-### 2. Web Application Fingerprinting
-**WAF Detection (Wafw00f identifying ModSecurity)**
+**GHDB (Google Hacking Database) - Exposed IoT WebcamXP Feeds**
+![GHDB Webcam 1](./Screenshots/09_ghdb_webcam.png)
+![GHDB Webcam 2](./Screenshots/10_ghdb_webcam2.png)
+
+### 2. Kali Linux CLI Footprinting Tools
+**WHOIS Enumeration**
+![WHOIS](./Screenshots/15_whois.png)
+
+**Nslookup (DNS Resolution)**
+![Nslookup](./Screenshots/13_nslookup.png)
+
+**DNSRecon (DNS Enumeration)**
+![DNSRecon](./Screenshots/11_dnsrecon.png)
+
+**WhatWeb (Technology Fingerprinting)**
+![WhatWeb](./Screenshots/14_whatweb.png)
+
+**Curl (HTTP Headers)**
+![Curl](./Screenshots/12_curl.png)
+
+**Wafw00f (WAF Detection identifying ModSecurity)**
 ![Wafw00f Output](./Screenshots/01_wafw00f.png)
 
 ### 3. Active Network Scanning (Zenmap / Nmap)
@@ -31,8 +45,3 @@ Here is the visual evidence collected during the Week 2 Footprinting and Scannin
 
 **Vulnerability Discovery: Anonymous FTP Login Allowed**
 ![Nmap FTP](./Screenshots/03_nmap_ftp.png)
-
-### 4. GHDB (Google Hacking Database)
-**Exposed IoT WebcamXP Feeds Discovered via Google Dorks**
-![GHDB Webcam 1](./Screenshots/09_ghdb_webcam.png)
-![GHDB Webcam 2](./Screenshots/10_ghdb_webcam2.png)
