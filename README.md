@@ -21,7 +21,7 @@ This project covers Phase 1 and Phase 2 of a penetration test: Passive Reconnais
 *   **GHDB Discovery:** Utilized Google Dorks to identify unauthenticated IoT WebcamXP streams and open directory listings.
 
 ## 📂 Repository Structure
-*   📄 `Shaheer_Ayan_Week2_PenTest_Report.pdf` - The full professional penetration testing report including risk analysis and remediation steps.
+*   📄 `Week2_PenTest_Report.pdf` - The full professional penetration testing report including risk analysis and remediation steps.
 *   📸 `Screenshots/` - Sanitized evidence of the tools used (Maltego graph, Nmap outputs, etc.).
 
 ## 🧠 Key Takeaways
